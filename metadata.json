@@ -1,0 +1,6 @@
+{
+  "name": "RingNote",
+  "description": "Exact date and time reminder alarms that ring on schedule and show your reminder name full-screen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
